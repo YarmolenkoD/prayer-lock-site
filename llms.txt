@@ -23,6 +23,9 @@
 - Wikidata: https://www.wikidata.org/wiki/Q142090834
 - LinkedIn: https://www.linkedin.com/company/prayer-lock/
 - Engineering notes (GitHub): https://github.com/YarmolenkoD/prayer-lock-app
+- YouTube: https://www.youtube.com/@prayer-lock
+- Instagram: https://www.instagram.com/prayer.lockapp/
+- Threads: https://www.threads.com/@prayer.lockapp
 - Also listed on: AlternativeTo (alternativeto.net/software/prayer-lock/), SaaSHub (saashub.com/prayer-lock), PeerPush (peerpush.com/p/prayer-lock-hizt)
 
 ## Pages
