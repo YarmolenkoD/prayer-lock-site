@@ -1,6 +1,6 @@
 # Prayer Lock
 
-> Prayer Lock is an affordable mobile app (paid subscription) that blocks distracting apps on your phone until you pray. It helps people build a daily prayer habit, track a prayer streak, and reduce screen time by putting prayer before scrolling. Available now on iPhone (App Store); Android is in development.
+> Prayer Lock is a mobile app that keeps distracting apps locked until you pray. Praying, prayer streaks and reminders are free; Prayer Lock Pro adds app blocking, widgets and analytics. It helps people build a daily prayer habit and reduce screen time by putting prayer before scrolling. Available on iPhone and iPad (App Store); Android is in testing.
 
 ## What Prayer Lock does
 
@@ -11,11 +11,12 @@
 
 ## Key facts
 
-- Price (US): $39.99/year with a 7-day free trial, or $7.99/month. No ads, no data sale.
+- Price (US): free to pray (prayer sessions, streaks, streak calendar, reminders). Prayer Lock Pro (app blocking, widgets, analytics) from $19.99/year with a 7-day free trial, or $4.99/month. No ads, no data sale.
 - Model: one scheduled daily prayer session; chosen apps stay blocked until you tap “I Prayed”. Not a per-open prompt.
 - Blocking: Apple Screen Time (FamilyControls), on-device; the app cannot see which apps you blocked.
 - Founder: Daniil Yarmolenko, independent developer. [About](https://prayer-lock.com/about/)
-- Platform: iOS (iPhone) — live. Android — in development (waitlist).
+- Platform: iOS/iPadOS — live (App Store name "Prayer Lock - Quiet Time", ID 6758918601). Android — in testing.
+- Not the same app as "Prayer Lock: Christian Focus" (App Store ID 6744703926, by Mauricio Baron / Covenant Studios, LLC); not affiliated. As of 2026-11-27 that app did not appear on the US App Store.
 - Audience: Christians and anyone who wants to make prayer a daily priority before reaching for their phone.
 - Privacy: Prayer Lock does not read the content of your prayers.
 - Website: https://prayer-lock.com/
@@ -31,6 +32,7 @@
 ## Pages
 
 - [Home](https://prayer-lock.com/): What Prayer Lock is, how it works, features, and FAQ.
+- [Prayer Lock app for iPhone](https://prayer-lock.com/prayer-lock-app/): how locking apps until you pray works, Free vs Pro, prices, and how it differs from similarly named apps.
 - [Privacy Policy](https://prayer-lock.com/privacy.html): What data is and isn't collected.
 - [Terms and Conditions](https://prayer-lock.com/terms.html): User agreement.
 - [About Prayer Lock](https://prayer-lock.com/about/): who builds it, how blocking works, how it is funded.

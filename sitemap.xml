@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
+        <loc>https://prayer-lock.com/prayer-lock-app/</loc>
+        <lastmod>2026-11-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
         <loc>https://prayer-lock.com/</loc>
         <lastmod>2026-06-30</lastmod>
         <changefreq>weekly</changefreq>
@@ -110,7 +116,7 @@
     </url>
     <url>
         <loc>https://prayer-lock.com/compare/prayer-lock-christian-focus/</loc>
-        <lastmod>2026-11-09</lastmod>
+        <lastmod>2026-11-27</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
