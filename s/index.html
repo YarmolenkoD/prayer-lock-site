@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, follow">
+<title>Prayer Lock: pray before you scroll</title>
+<meta name="description" content="Prayer Lock keeps distracting apps locked until you pray. Free on iPhone.">
+<meta property="og:title" content="Prayer Lock: pray before you scroll">
+<meta property="og:description" content="Distracting apps stay locked until you pray. Free on iPhone.">
+<meta property="og:image" content="https://prayer-lock.com/app-icon.png">
+<link rel="canonical" href="https://prayer-lock.com/">
+<script>
+  // Share-card link: iPhone/iPad go straight to the App Store with ct=share
+  // so App Store Connect attributes the install to in-app sharing.
+  (function () {
+    var ua = navigator.userAgent || '';
+    var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && 'ontouchend' in document);
+    if (ios) {
+      location.replace('https://apps.apple.com/app/apple-store/id6758918601?pt=123877204&ct=share&mt=8');
+    } else {
+      location.replace('/?utm_source=share&utm_medium=share_card');
+    }
+  })();
+</script>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #FFF8F1; color: #2A1A10;
+         font-family: -apple-system, system-ui, sans-serif; text-align: center; padding: 16px; }
+  a { color: #E8703F; font-weight: 700; }
+  img { width: 88px; height: 88px; border-radius: 20px; }
+</style>
+</head>
+<body>
+  <main>
+    <img src="/app-icon.png" alt="Prayer Lock app icon">
+    <h1>Prayer Lock</h1>
+    <p><a href="https://apps.apple.com/app/apple-store/id6758918601?pt=123877204&amp;ct=share&amp;mt=8">Download on the App Store</a></p>
+    <p><a href="/">prayer-lock.com</a></p>
+  </main>
+</body>
+</html>
