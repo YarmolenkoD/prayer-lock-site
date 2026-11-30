@@ -11,7 +11,7 @@
 
 ## Key facts
 
-- Price (US): free to pray (prayer sessions, streaks, streak calendar, reminders). Prayer Lock Pro (app blocking, widgets, analytics) from $19.99/year with a 7-day free trial, or $4.99/month. No ads, no data sale.
+- Price (US): free to pray (prayer sessions, streaks, streak calendar, reminders). Prayer Lock Pro (app blocking, widgets, analytics) from $29.99/year with a 7-day free trial, or $9.99/month. No ads, no data sale.
 - Model: one scheduled daily prayer session; chosen apps stay blocked until you tap “I Prayed”. Not a per-open prompt.
 - Blocking: Apple Screen Time (FamilyControls), on-device; the app cannot see which apps you blocked.
 - Founder: Daniil Yarmolenko, independent developer. [About](https://prayer-lock.com/about/)
