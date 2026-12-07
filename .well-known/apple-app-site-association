@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["277LP32K65.com.prayerlock.ios"],
+        "components": [
+          { "/": "/open", "comment": "open the app" },
+          { "/": "/open/*", "comment": "open the app" }
+        ]
+      }
+    ]
+  }
+}

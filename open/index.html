@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Open Prayer Lock</title>
+<!-- With the app installed (a build with applinks:prayer-lock.com) iOS opens
+     the app instead of this page. Otherwise: send people to their store. -->
+<script>
+  var ios = 'https://apps.apple.com/app/prayer-lock-quiet-time/id6758918601';
+  var android = 'https://play.google.com/store/apps/details?id=com.prayerlock.android';
+  location.replace(/android/i.test(navigator.userAgent) ? android : ios);
+</script>
+<meta http-equiv="refresh" content="1;url=https://apps.apple.com/app/prayer-lock-quiet-time/id6758918601">
+<link rel="icon" href="/favicon.ico">
+<style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#FF7A3D;font:700 18px -apple-system,Helvetica,Arial,sans-serif;color:#1C120B}a{color:#1C120B}</style>
+</head>
+<body>
+<p><a href="https://apps.apple.com/app/prayer-lock-quiet-time/id6758918601">Open Prayer Lock on the App Store</a></p>
+</body>
+</html>
