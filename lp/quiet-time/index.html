@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#FBF7F0">
+<meta name="theme-color" content="#FF7A3D">
 <title>Prayer Lock — Guard Your Daily Quiet Time With God | Prayer App</title>
 <meta name="description" content="Prayer Lock blocks your phone each morning until you spend time with God. Build a daily quiet-time habit and start the day in prayer.">
 <meta name="keywords" content="quiet time app, daily devotional, morning prayer, daily prayer habit, time with God, Christian app, prayer reminder, walk with God, devotional habit">
@@ -122,374 +122,113 @@
   ]
 }
 </script>
-
-<style>
-  :root {
-    --cream: #FBF7F0;
-    --brown: #6B4F34;
-    --gold: #C9A24B;
-    --text: #2A2622;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    background: var(--cream);
-    color: var(--text);
-    line-height: 1.65;
-    -webkit-font-smoothing: antialiased;
-  }
-  h1, h2, h3 {
-    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
-    color: var(--brown);
-    line-height: 1.25;
-    font-weight: 600;
-  }
-  a { color: var(--brown); }
-  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
-
-  header {
-    padding: 22px 0;
-  }
-  .wordmark {
-    font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-    font-size: 1.35rem;
-    font-weight: 600;
-    color: var(--brown);
-    text-decoration: none;
-    letter-spacing: 0.2px;
-  }
-  .wordmark span { color: var(--gold); }
-
-  .hero {
-    background: linear-gradient(180deg, #FEFCF8 0%, #FBF3E6 100%);
-    padding: 40px 0 64px;
-    text-align: center;
-    border-bottom: 1px solid #EFE4D2;
-  }
-  .hero-icon {
-    width: 96px; height: 96px;
-    border-radius: 22px;
-    box-shadow: 0 10px 30px rgba(107,79,52,0.18);
-    margin-bottom: 22px;
-  }
-  .hero h1 {
-    font-size: 2.5rem;
-    max-width: 640px;
-    margin: 0 auto 18px;
-  }
-  .hero p.sub {
-    font-size: 1.18rem;
-    max-width: 560px;
-    margin: 0 auto 30px;
-    color: #5C544A;
-  }
-  .badges {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
-  }
-  .badge-row {
-    display: flex;
-    gap: 16px;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-  }
-  .app-button { display: inline-block; text-decoration: none; transition: all 0.3s ease; cursor: pointer; border: none; background: none; padding: 0; margin: 0; }
-  .app-button:hover { transform: translateY(-4px); opacity: 0.85; }
-  .app-button:active { outline: none; }
-  .app-button img { height: 70px; width: auto; display: block; }
-  .waitlist {
-    font-size: 0.95rem;
-    color: #7A6E5E;
-    text-decoration: none;
-    border-bottom: 1px dotted #B7A88F;
-  }
-  .waitlist:hover { color: var(--brown); }
-
-  .shot-hero {
-    margin: 44px auto 0;
-    max-width: 280px;
-  }
-  .shot-hero img {
-    width: 100%;
-    border-radius: 26px;
-    box-shadow: 0 18px 44px rgba(107,79,52,0.22);
-    border: 1px solid #EADFC9;
-  }
-
-  section { padding: 60px 0; }
-  section.tint { background: #FCF6EB; border-top: 1px solid #EFE4D2; border-bottom: 1px solid #EFE4D2; }
-  .section-title {
-    text-align: center;
-    font-size: 1.9rem;
-    margin-bottom: 12px;
-  }
-  .section-intro {
-    text-align: center;
-    max-width: 560px;
-    margin: 0 auto 40px;
-    color: #5C544A;
-  }
-
-  .steps {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-  }
-  .step {
-    background: #FFFDFA;
-    border: 1px solid #EFE4D2;
-    border-radius: 18px;
-    padding: 28px 24px;
-    text-align: center;
-    box-shadow: 0 6px 18px rgba(107,79,52,0.06);
-  }
-  .step .num {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 44px; height: 44px;
-    border-radius: 50%;
-    background: var(--gold);
-    color: #fff;
-    font-family: "Iowan Old Style", Palatino, Georgia, serif;
-    font-size: 1.2rem;
-    font-weight: 600;
-    margin-bottom: 16px;
-  }
-  .step h3 { font-size: 1.15rem; margin-bottom: 8px; }
-  .step p { color: #5C544A; font-size: 0.98rem; }
-
-  .features {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-    max-width: 780px;
-    margin: 0 auto;
-  }
-  .feature {
-    background: #FFFDFA;
-    border: 1px solid #EFE4D2;
-    border-radius: 18px;
-    padding: 24px 26px;
-    box-shadow: 0 6px 18px rgba(107,79,52,0.06);
-  }
-  .feature h3 { font-size: 1.12rem; margin-bottom: 6px; }
-  .feature p { color: #5C544A; font-size: 0.97rem; }
-
-  .who {
-    max-width: 640px;
-    margin: 0 auto;
-    text-align: center;
-    font-size: 1.15rem;
-    color: #4A433B;
-  }
-  .who h2 { font-size: 1.9rem; margin-bottom: 16px; }
-
-  .faq { max-width: 720px; margin: 0 auto; }
-  .faq h2 { text-align: center; font-size: 1.9rem; margin-bottom: 36px; }
-  .qa {
-    background: #FFFDFA;
-    border: 1px solid #EFE4D2;
-    border-radius: 16px;
-    padding: 22px 24px;
-    margin-bottom: 16px;
-    box-shadow: 0 5px 14px rgba(107,79,52,0.05);
-  }
-  .qa h3 { font-size: 1.1rem; margin-bottom: 6px; color: var(--brown); }
-  .qa p { color: #5C544A; font-size: 0.98rem; }
-
-  .shots-row {
-    display: flex;
-    gap: 18px;
-    justify-content: center;
-    flex-wrap: wrap;
-    margin-top: 8px;
-  }
-  .shots-row img {
-    width: 200px;
-    max-width: 44%;
-    border-radius: 20px;
-    box-shadow: 0 12px 30px rgba(107,79,52,0.16);
-    border: 1px solid #EADFC9;
-  }
-
-  footer {
-    background: #F3E9D8;
-    border-top: 1px solid #E7D9BF;
-    padding: 40px 0;
-    text-align: center;
-  }
-  .footer-links {
-    display: flex;
-    gap: 24px;
-    justify-content: center;
-    flex-wrap: wrap;
-    margin-bottom: 14px;
-  }
-  .footer-links a {
-    color: var(--brown);
-    text-decoration: none;
-    font-size: 0.98rem;
-  }
-  .footer-links a:hover { color: var(--gold); }
-  .copyright { color: #8A7B64; font-size: 0.9rem; }
-
-  @media (max-width: 720px) {
-    .hero h1 { font-size: 2rem; }
-    .steps { grid-template-columns: 1fr; }
-    .features { grid-template-columns: 1fr; }
-  }
-        /* Social links */
-        .social-links { display: flex; justify-content: center; align-items: center; gap: 12px; margin: 0 0 18px; padding: 0; list-style: none; }
-        footer .social-links a { margin: 0; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: #fff; border: 1px solid rgba(124, 92, 60, 0.14); box-shadow: 0 1px 2px rgba(60, 40, 20, 0.06), 0 4px 12px rgba(60, 40, 20, 0.06); color: #7C5C3C; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease, background .2s ease, color .2s ease, border-color .2s ease; }
-        footer .social-links a:hover, footer .social-links a:focus-visible { transform: translateY(-2px); color: #fff; border-color: transparent; box-shadow: 0 8px 18px rgba(60, 40, 20, 0.18); text-decoration: none; }
-        footer .social-links a.yt:hover, footer .social-links a.yt:focus-visible { background: #FF0000; }
-        footer .social-links a.ig:hover, footer .social-links a.ig:focus-visible { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
-        footer .social-links a.th:hover, footer .social-links a.th:focus-visible { background: #000; }
-        .social-links svg { width: 20px; height: 20px; fill: currentColor; }
-</style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Rubik:wght@400;600;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/landing/landing.css">
+    <link rel="stylesheet" href="/landing/page.css">
 </head>
 <body>
-
-<header>
-  <div class="wrap">
-    <a href="/" class="wordmark">Prayer<span>Lock</span></a>
-  </div>
-</header>
-
-<section class="hero">
-  <div class="wrap">
-    <img src="/app-icon.png" alt="Prayer Lock app icon" class="hero-icon">
-    <h1>Give God the first minutes of your day.</h1>
-    <p class="sub">Prayer Lock gently holds your phone until you have spent time with God. Let prayer come before the scroll, and let your quiet time be protected.</p>
-    <div class="badges">
-      <div class="badge-row">
-        <a class="app-button" href="https://apps.apple.com/app/prayer-lock-quiet-time/id6758918601" target="_blank" rel="noopener" aria-label="Download Prayer Lock on the App Store">
-          <img src="/apple.svg" alt="Download Prayer Lock on the App Store">
-        </a>
-      </div>
-      <a class="waitlist" href="/">Android coming soon — join the waitlist</a>
-    </div>
-    <div class="shot-hero">
-      <img src="/screenshot-1.png" alt="Prayer Lock quiet-time screen on iPhone">
-    </div>
-  </div>
+<header class="top"><div class="wrap top-in">
+<a class="brand-pill" href="/"><img src="/app-icon.png" alt="" width="40" height="40">Prayer Lock</a>
+<nav class="nav" aria-label="Site"><a href="/blog/">Blog</a><a href="/compare/">Compare</a><a href="/about/">About</a></nav>
+<a class="btn sm" href="https://apps.apple.com/app/prayer-lock-quiet-time/id6758918601" target="_blank" rel="noopener">Get the app</a>
+</div></header>
+<main>
+<div class="lp-hero"><div class="wrap lp-grid">
+<div class="t">
+<img class="icon-badge" src="/app-icon.png" alt="Prayer Lock app icon" width="76" height="76">
+<h1>Give God the first minutes of your day.</h1>
+<p class="sub">Prayer Lock gently holds your phone until you have spent time with God. Let prayer come before the scroll, and let your quiet time be protected.</p>
+<div class="row stores">
+<a class="shop apple" href="https://apps.apple.com/app/prayer-lock-quiet-time/id6758918601" target="_blank" rel="noopener" aria-label="Download Prayer Lock on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a>
+<button type="button" class="shop google" onclick="openWaitlistModal('android')" aria-label="Get Prayer Lock on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00C3FF" d="M3 2.6v18.8L12.8 12z"/><path fill="#00E27A" d="M3 2.6 12.8 12l3.3-3.2L4.6 2.3C3.9 1.9 3.2 2 3 2.6z"/><path fill="#FF4B55" d="M3 21.4c.2.6.9.7 1.6.3l11.5-6.5-3.3-3.2z"/><path fill="#FFC400" d="M16.1 8.8 12.8 12l3.3 3.2 4.1-2.3c1.1-.6 1.1-1.2 0-1.8z"/></svg><span><small>Soon on</small>Google Play</span></button>
+</div>
+</div>
+<div class="phone"><img src="/landing/focus.jpg" alt="Prayer Lock quiet-time screen on iPhone" width="756" height="1690" loading="lazy"></div>
+</div></div>
+<div class="tape static" aria-hidden="true"><div><span>GOD FIRST</span><span>✦</span><span>SCROLL LATER</span><span>✦</span><span>QUIET TIME</span><span>✦</span><span>EVERY MORNING</span><span>✦</span><span>GRACE NOT GUILT</span><span>✦</span><span>GOD FIRST</span><span>✦</span><span>SCROLL LATER</span><span>✦</span><span>QUIET TIME</span><span>✦</span><span>EVERY MORNING</span><span>✦</span><span>GRACE NOT GUILT</span><span>✦</span><span>GOD FIRST</span><span>✦</span><span>SCROLL LATER</span><span>✦</span><span>QUIET TIME</span><span>✦</span><span>EVERY MORNING</span><span>✦</span><span>GRACE NOT GUILT</span><span>✦</span><span>GOD FIRST</span><span>✦</span><span>SCROLL LATER</span><span>✦</span><span>QUIET TIME</span><span>✦</span><span>EVERY MORNING</span><span>✦</span><span>GRACE NOT GUILT</span><span>✦</span></div></div>
+<section class="wrap">
+<h2 class="center">How Prayer Lock protects your quiet time</h2>
+<p class="lead-center">A simple, gentle rhythm that puts prayer first thing in the morning.</p>
+<div class="steps3">
+<div class="st" style="--r:-2deg;background:var(--pink)"><span class="num">1</span><h3>Choose apps to block</h3><p>Pick the apps you reach for first thing — the ones that pull you away from prayer before the day begins.</p></div>
+<div class="st" style="--r:1.5deg;background:var(--sky)"><span class="num">2</span><h3>Phone stays locked until you pray</h3><p>Each morning those apps stay quiet. Your phone waits while you turn your heart toward God.</p></div>
+<div class="st" style="--r:-1deg;background:var(--lime)"><span class="num">3</span><h3>Finish your quiet time, then unlock</h3><p>When you have spent time with God, your phone opens back up — prayer first, everything else after.</p></div>
+</div>
 </section>
-
-<section class="tint">
-  <div class="wrap">
-    <h2 class="section-title">How Prayer Lock protects your quiet time</h2>
-    <p class="section-intro">A simple, gentle rhythm that puts prayer first thing in the morning.</p>
-    <div class="steps">
-      <div class="step">
-        <div class="num">1</div>
-        <h3>Choose apps to block</h3>
-        <p>Pick the apps you reach for first thing — the ones that pull you away from prayer before the day begins.</p>
-      </div>
-      <div class="step">
-        <div class="num">2</div>
-        <h3>Phone stays locked until you pray</h3>
-        <p>Each morning those apps stay quiet. Your phone waits while you turn your heart toward God.</p>
-      </div>
-      <div class="step">
-        <div class="num">3</div>
-        <h3>Finish your quiet time, then unlock</h3>
-        <p>When you have spent time with God, your phone opens back up — prayer first, everything else after.</p>
-      </div>
-    </div>
-  </div>
+<section class="wrap" style="padding-top:20px">
+<h2 class="center">Features</h2>
+<p class="lead-center">Small, thoughtful tools to help your walk with God become a daily habit.</p>
+<div class="feats">
+<div class="st" style="--r:-1.5deg;background:#fff"><div class="art" data-art="hold" aria-hidden="true"></div><h3>Block your phone until you pray</h3><p>Remove the pull of the screen in the morning so your quiet time is the first thing you do, not the last.</p></div>
+<div class="st" style="--r:2deg;background:var(--sun)"><div class="art" data-art="walk" aria-hidden="true"></div><h3>Daily prayer streak</h3><p>Watch your quiet time grow day by day. A gentle streak that encourages faithfulness without pressure.</p></div>
+<div class="st" style="--r:1deg;background:var(--sky)"><div class="art" data-art="book" aria-hidden="true"></div><h3>Prayer history &amp; reflection</h3><p>Look back on your prayers and see how God has been at work. Space to reflect and to give thanks.</p></div>
+<div class="st" style="--r:-2deg;background:var(--pink)"><div class="art" data-art="coffee" aria-hidden="true"></div><h3>Less screen time, more time with God</h3><p>Trade a few minutes of scrolling for a few minutes with the Lord, and let it shape your whole day.</p></div>
+</div>
 </section>
-
-<section>
-  <div class="wrap">
-    <h2 class="section-title">Features</h2>
-    <p class="section-intro">Small, thoughtful tools to help your walk with God become a daily habit.</p>
-    <div class="features">
-      <div class="feature">
-        <h3>Block your phone until you pray</h3>
-        <p>Remove the pull of the screen in the morning so your quiet time is the first thing you do, not the last.</p>
-      </div>
-      <div class="feature">
-        <h3>Daily prayer streak</h3>
-        <p>Watch your quiet time grow day by day. A gentle streak that encourages faithfulness without pressure.</p>
-      </div>
-      <div class="feature">
-        <h3>Prayer history &amp; reflection</h3>
-        <p>Look back on your prayers and see how God has been at work. Space to reflect and to give thanks.</p>
-      </div>
-      <div class="feature">
-        <h3>Less screen time, more time with God</h3>
-        <p>Trade a few minutes of scrolling for a few minutes with the Lord, and let it shape your whole day.</p>
-      </div>
-    </div>
-  </div>
+<section class="wrap" style="padding-top:20px">
+<div class="who-slab">
+<div class="t"><h2>Who it's for</h2><p>Prayer Lock is for believers who mean to pray but reach for the phone first. If you long for unhurried morning time with God — and could use a gentle hand to guard it — this was made for you.</p><span class="hand">made for you</span></div>
+<div class="phones"><div class="phone"><img src="/landing/home.jpg" alt="Prayer Lock prayer streak screen" width="756" height="1690" loading="lazy"></div><div class="phone"><img src="/landing/focus.jpg" alt="Prayer Lock prayer history screen" width="756" height="1690" loading="lazy"></div></div>
+</div>
 </section>
+<section class="wrap faq lpq">
+<h2 class="center">Frequently asked questions</h2>
 
-<section class="tint">
-  <div class="wrap">
-    <div class="who">
-      <h2>Who it's for</h2>
-      <p>Prayer Lock is for believers who mean to pray but reach for the phone first. If you long for unhurried morning time with God — and could use a gentle hand to guard it — this was made for you.</p>
-    </div>
-    <div class="shots-row">
-      <img src="/screenshot-2.png" alt="Prayer Lock prayer streak screen">
-      <img src="/screenshot-3.png" alt="Prayer Lock prayer history screen">
-    </div>
-  </div>
+<details><summary>What is Prayer Lock?</summary><p>Prayer Lock is an iOS app that helps you protect your daily quiet time with God. It keeps chosen apps locked each morning until you take time to pray, so your first minutes go to God instead of a screen.</p></details>
+<details><summary>How does it block my phone until I pray?</summary><p>You choose which apps you want to hold back. Prayer Lock keeps them locked when you wake up, and they only unlock once you have finished your quiet time. It gently removes the distraction so prayer comes first.</p></details>
+<details><summary>Is it free?</summary><p>Yes — praying, streaks and reminders in Prayer Lock are free. Prayer Lock Pro adds app blocking, widgets and analytics from $29.99/year with a 7-day free trial, or $9.99/month in the US.</p></details>
+<details><summary>Is it on Android?</summary><p>Not yet. Prayer Lock is currently available on iOS. An Android version is on the way, and you can join the waitlist to be notified when it launches.</p></details>
+<details><summary>Does it read my prayers?</summary><p>No. Your prayers and reflections are private. Prayer Lock does not read them, and anything you write stays yours.</p></details>
+<details><summary>What if I miss a day?</summary><p>That is okay. Prayer Lock is built on grace, not guilt. If you miss a day your streak simply restarts, and you are welcome to begin again the very next morning.</p></details>
 </section>
-
-<section>
-  <div class="wrap">
-    <div class="faq">
-      <h2>Frequently asked questions</h2>
-      <div class="qa">
-        <h3>What is Prayer Lock?</h3>
-        <p>Prayer Lock is an iOS app that helps you protect your daily quiet time with God. It keeps chosen apps locked each morning until you take time to pray, so your first minutes go to God instead of a screen.</p>
-      </div>
-      <div class="qa">
-        <h3>How does it block my phone until I pray?</h3>
-        <p>You choose which apps you want to hold back. Prayer Lock keeps them locked when you wake up, and they only unlock once you have finished your quiet time. It gently removes the distraction so prayer comes first.</p>
-      </div>
-      <div class="qa">
-        <h3>Is it free?</h3>
-        <p>Yes — praying, streaks and reminders in Prayer Lock are free. Prayer Lock Pro adds app blocking, widgets and analytics from $29.99/year with a 7-day free trial, or $9.99/month in the US.</p>
-      </div>
-      <div class="qa">
-        <h3>Is it on Android?</h3>
-        <p>Not yet. Prayer Lock is currently available on iOS. An Android version is on the way, and you can join the waitlist to be notified when it launches.</p>
-      </div>
-      <div class="qa">
-        <h3>Does it read my prayers?</h3>
-        <p>No. Your prayers and reflections are private. Prayer Lock does not read them, and anything you write stays yours.</p>
-      </div>
-      <div class="qa">
-        <h3>What if I miss a day?</h3>
-        <p>That is okay. Prayer Lock is built on grace, not guilt. If you miss a day your streak simply restarts, and you are welcome to begin again the very next morning.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
+<section class="end"><div class="wrap">
+<h2>Your feed can wait. Your Father is waiting.</h2>
+<div class="row stores">
+<a class="shop apple" href="https://apps.apple.com/app/prayer-lock-quiet-time/id6758918601" target="_blank" rel="noopener" aria-label="Download Prayer Lock on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Download on the</small>App Store</span></a>
+<button type="button" class="shop google" onclick="openWaitlistModal('android')" aria-label="Get Prayer Lock on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00C3FF" d="M3 2.6v18.8L12.8 12z"/><path fill="#00E27A" d="M3 2.6 12.8 12l3.3-3.2L4.6 2.3C3.9 1.9 3.2 2 3 2.6z"/><path fill="#FF4B55" d="M3 21.4c.2.6.9.7 1.6.3l11.5-6.5-3.3-3.2z"/><path fill="#FFC400" d="M16.1 8.8 12.8 12l3.3 3.2 4.1-2.3c1.1-.6 1.1-1.2 0-1.8z"/></svg><span><small>Soon on</small>Google Play</span></button>
+</div>
+</div></section>
+</main>
 <footer>
-  <div class="wrap">
-      <ul class="social-links">
-          <li><a class="yt" href="https://www.youtube.com/@prayer-lock" target="_blank" rel="noopener me" aria-label="Prayer Lock on YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></li>
-          <li><a class="ig" href="https://www.instagram.com/prayer.lockapp/" target="_blank" rel="noopener me" aria-label="Prayer Lock on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a></li>
-          <li><a class="th" href="https://www.threads.com/@prayer.lockapp" target="_blank" rel="noopener me" aria-label="Prayer Lock on Threads" title="Threads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a></li>
-      </ul>
-    <div class="footer-links">
-      <a href="/">Home</a>
-      <a href="/blog/">Blog</a>
-      <a href="/privacy.html">Privacy</a>
-      <a href="/terms.html">Terms</a>
-    </div>
-    <p class="copyright">© 2026 Prayer Lock.</p>
-  </div>
+<h2>Come say hi</h2>
+<div class="socials"><a class="soc yt" href="https://www.youtube.com/@prayer-lock" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><span>YouTube</span></a><a class="soc ig" href="https://www.instagram.com/prayer.lockapp/" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg><span>Instagram</span></a><a class="soc th" href="https://www.threads.com/@prayer.lockapp" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg><span>Threads</span></a></div>
+<nav class="footer-links" aria-label="More pages"><a href="/">Home</a><a href="/blog/">Blog</a><a href="/compare/">Compare</a><a href="/about/">About</a><a href="/prayer-lock-app/">The app</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/delete-account.html">Delete Account</a></nav>
+<p class="legal" style="margin-top:22px"><span>&copy; 2026 Prayer Lock. All rights reserved.</span> <a href="#" onclick="openContactModal(); return false;">Contact Us</a></p>
+<details class="more"><summary>More ways to use Prayer Lock</summary>
+<div class="footer-variants"><a href="/lp/focus/">Beat doomscrolling</a><a href="/lp/quiet-time/">Daily quiet time</a><a href="/lp/catholic/">Keep your prayer rule</a><a href="/lp/morning-routine/">Morning prayer habit</a></div>
+</details>
 </footer>
 
+<div class="modal-overlay" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+<div class="modal-content">
+<button type="button" class="modal-close" onclick="closeModals()" aria-label="Close">&times;</button>
+<h2 id="contactTitle">Contact Us</h2>
+<p>Have a question or feedback? We&#x27;d love to hear from you.</p>
+<form class="waitlist-form" id="contactForm">
+<label class="form-group">Email address<input type="email" id="contactEmail" name="email" placeholder="your@email.com" required autocomplete="email"></label>
+<label class="form-group">Message<textarea id="contactMessage" name="message" placeholder="Write your message here..." required rows="4"></textarea></label>
+<button type="submit" class="submit-btn">Send message</button>
+<div class="form-message" aria-live="polite"></div>
+</form>
+</div>
+</div>
+<div class="modal-overlay" id="waitlistModal" role="dialog" aria-modal="true" aria-labelledby="waitTitle">
+<div class="modal-content">
+<button type="button" class="modal-close" onclick="closeModals()" aria-label="Close">&times;</button>
+<h2 id="waitTitle">Join the waitlist</h2>
+<p>Be the first to know when Prayer Lock launches on your device.</p>
+<form class="waitlist-form" id="waitlistForm">
+<label class="form-group">Email address<input type="email" id="userEmail" name="email" placeholder="your@email.com" required autocomplete="email"></label>
+<button type="submit" class="submit-btn">Join waitlist</button>
+<div class="form-message" aria-live="polite"></div>
+</form>
+</div>
+</div>
+<script>window.FORM_TEXT = {"send": "Send message", "sending": "Sending...", "sent": "✓ Message sent! We'll get back to you soon.", "join": "Join waitlist", "joining": "Adding...", "joined": "✓ You're on the list! We'll notify you at launch.", "error": "✗ Something went wrong. Please try again."};</script>
+<script src="/landing/forms.js"></script>
+<script src="/landing/art.js"></script>
+<script src="/landing/page.js"></script>
 </body>
 </html>

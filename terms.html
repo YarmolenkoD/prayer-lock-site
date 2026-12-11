@@ -6,7 +6,7 @@
     <title>Terms and Conditions — Prayer Lock | User Agreement</title>
     <meta name="description" content="Terms and Conditions for using Prayer Lock. Read our user agreement covering app blocking, data usage and your rights.">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#FAF8F5">
+    <meta name="theme-color" content="#FF7A3D">
 
     <meta property="og:site_name" content="Prayer Lock">
     <meta property="og:title" content="Terms and Conditions — Prayer Lock">
@@ -45,547 +45,403 @@
         }
     }
     </script>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-            line-height: 1.8;
-            color: #1C1C1E;
-            background: #FAF8F5;
-            padding: 40px 20px;
-        }
-
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            background: white;
-            padding: 60px;
-            border-radius: 16px;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-        }
-
-        header {
-            margin-bottom: 40px;
-            text-align: center;
-        }
-
-        .logo {
-            font-size: 24px;
-            font-weight: 700;
-            color: #7C5C3C;
-            letter-spacing: -0.5px;
-            margin-bottom: 10px;
-        }
-
-        h1 {
-            font-size: 2.5rem;
-            font-weight: 800;
-            color: #1C1C1E;
-            margin-bottom: 10px;
-            letter-spacing: -1px;
-        }
-
-        .last-updated {
-            color: #8E8E93;
-            font-size: 0.9rem;
-            margin-bottom: 40px;
-        }
-
-        h2 {
-            font-size: 1.75rem;
-            font-weight: 700;
-            color: #1C1C1E;
-            margin: 40px 0 20px 0;
-            letter-spacing: -0.5px;
-        }
-
-        h3 {
-            font-size: 1.25rem;
-            font-weight: 600;
-            color: #1C1C1E;
-            margin: 30px 0 15px 0;
-        }
-
-        p {
-            margin-bottom: 16px;
-            color: #3C3C43;
-        }
-
-        ul, ol {
-            margin: 16px 0 16px 30px;
-            color: #3C3C43;
-        }
-
-        li {
-            margin-bottom: 12px;
-        }
-
-        strong {
-            color: #1C1C1E;
-            font-weight: 600;
-        }
-
-        .highlight {
-            background: #FFF8E7;
-            padding: 20px;
-            border-left: 4px solid #D4A574;
-            margin: 20px 0;
-            border-radius: 4px;
-        }
-
-        .back-link {
-            display: inline-block;
-            margin-top: 40px;
-            padding: 12px 24px;
-            background: #7C5C3C;
-            color: white;
-            text-decoration: none;
-            border-radius: 8px;
-            font-weight: 600;
-            transition: all 0.3s ease;
-        }
-
-        .back-link:hover {
-            background: #6B4D2F;
-            transform: translateY(-2px);
-        }
-
-        footer {
-            text-align: center;
-            margin-top: 60px;
-            padding-top: 40px;
-            border-top: 1px solid #E5E5EA;
-        }
-
-        .footer-links {
-            margin-bottom: 20px;
-            display: flex;
-            justify-content: center;
-            gap: 32px;
-            flex-wrap: wrap;
-        }
-
-        .footer-links a {
-            color: #8E8E93;
-            text-decoration: none;
-            transition: color 0.2s ease;
-        }
-
-        .footer-links a:hover {
-            color: #7C5C3C;
-        }
-
-        @media (max-width: 768px) {
-            .container {
-                padding: 40px 30px;
-            }
-
-            h1 {
-                font-size: 2rem;
-            }
-
-            h2 {
-                font-size: 1.5rem;
-            }
-
-            h3 {
-                font-size: 1.1rem;
-            }
-        }
-
-        @media (max-width: 480px) {
-            body {
-                padding: 20px 10px;
-            }
-
-            .container {
-                padding: 30px 20px;
-            }
-
-            h1 {
-                font-size: 1.75rem;
-            }
-
-            h2 {
-                font-size: 1.35rem;
-            }
-        }
-        /* Social links */
-        .social-links { display: flex; justify-content: center; align-items: center; gap: 12px; margin: 0 0 18px; padding: 0; list-style: none; }
-        footer .social-links a { margin: 0; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: #fff; border: 1px solid rgba(124, 92, 60, 0.14); box-shadow: 0 1px 2px rgba(60, 40, 20, 0.06), 0 4px 12px rgba(60, 40, 20, 0.06); color: #7C5C3C; text-decoration: none; transition: transform .2s ease, box-shadow .2s ease, background .2s ease, color .2s ease, border-color .2s ease; }
-        footer .social-links a:hover, footer .social-links a:focus-visible { transform: translateY(-2px); color: #fff; border-color: transparent; box-shadow: 0 8px 18px rgba(60, 40, 20, 0.18); text-decoration: none; }
-        footer .social-links a.yt:hover, footer .social-links a.yt:focus-visible { background: #FF0000; }
-        footer .social-links a.ig:hover, footer .social-links a.ig:focus-visible { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
-        footer .social-links a.th:hover, footer .social-links a.th:focus-visible { background: #000; }
-        .social-links svg { width: 20px; height: 20px; fill: currentColor; }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Rubik:wght@400;600;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/landing/landing.css">
+    <link rel="stylesheet" href="/landing/page.css">
 </head>
 <body>
-    <div class="container">
-        <header>
-            <div class="logo">prayer lock</div>
-            <h1>Terms and Conditions</h1>
-            <p class="last-updated">Last Updated: February 12, 2026</p>
-        </header>
-
-        <main>
-            <section>
-                <p>Welcome to Prayer Lock. These Terms and Conditions ("Terms") govern your use of the Prayer Lock mobile application (the "App") and related services (collectively, the "Service"). By accessing or using our Service, you agree to be bound by these Terms.</p>
-
-                <div class="highlight">
-                    <strong>Important:</strong> Please read these Terms carefully before using the App. If you do not agree to these Terms, you may not use the Service.
-                </div>
-            </section>
-
-            <section>
-                <h2>1. Acceptance of Terms</h2>
-                <p>By creating an account, downloading, installing, or using Prayer Lock, you acknowledge that you have read, understood, and agree to be bound by these Terms and our Privacy Policy. If you are using the Service on behalf of an organization, you represent and warrant that you have the authority to bind that organization to these Terms.</p>
-            </section>
-
-            <section>
-                <h2>2. Description of Service</h2>
-                <p>Prayer Lock is a mobile application designed to help users maintain a consistent prayer practice by:</p>
-                <ul>
-                    <li><strong>Scheduling Prayer Times:</strong> Setting up customizable daily prayer schedules and reminders</li>
-                    <li><strong>App Blocking:</strong> Temporarily restricting access to selected applications during prayer sessions using iOS Screen Time API or similar platform-specific technologies</li>
-                    <li><strong>Prayer Tracking:</strong> Recording prayer sessions, durations, and maintaining prayer history</li>
-                    <li><strong>Streak Monitoring:</strong> Tracking consecutive days of completed prayers and personal statistics</li>
-                    <li><strong>Mood Logging:</strong> Recording mood and reflections after prayer sessions</li>
-                    <li><strong>Notifications:</strong> Sending prayer reminders and motivational notifications</li>
-                </ul>
-            </section>
-
-            <section>
-                <h2>3. User Accounts and Authentication</h2>
-
-                <h3>3.1 Account Creation</h3>
-                <p>To use Prayer Lock, you must create an account using one of the following authentication methods:</p>
-                <ul>
-                    <li>Apple Sign In</li>
-                    <li>Google Sign In</li>
-                </ul>
-
-                <h3>3.2 Account Responsibilities</h3>
-                <p>You are responsible for:</p>
-                <ul>
-                    <li>Maintaining the confidentiality of your account credentials</li>
-                    <li>All activities that occur under your account</li>
-                    <li>Providing accurate, current, and complete information during registration</li>
-                    <li>Notifying us immediately of any unauthorized use of your account</li>
-                </ul>
-
-                <h3>3.3 Account Eligibility</h3>
-                <p>You must be at least 13 years old to use Prayer Lock. If you are under 18, you must have permission from a parent or legal guardian to use the Service.</p>
-            </section>
-
-            <section>
-                <h2>4. App Blocking Functionality</h2>
-
-                <h3>4.1 Screen Time API and Permissions</h3>
-                <p>Prayer Lock uses platform-specific APIs (such as iOS Screen Time API with FamilyControls and ManagedSettings frameworks) to temporarily restrict access to selected applications during prayer sessions. By using this feature, you:</p>
-                <ul>
-                    <li>Grant Prayer Lock the necessary permissions to manage app restrictions on your device</li>
-                    <li>Acknowledge that you can select which apps to block during prayer time</li>
-                    <li>Understand that blocking is temporary and automatically lifts when the prayer session ends or is cancelled</li>
-                    <li>Accept responsibility for any consequences resulting from blocking or unblocking apps</li>
-                </ul>
-
-                <h3>4.2 Limitations and Disclaimers</h3>
-                <p>The app blocking feature:</p>
-                <ul>
-                    <li>Depends on platform-specific APIs that may change or become unavailable</li>
-                    <li>May not work on all devices or operating system versions</li>
-                    <li>Cannot block emergency services, system apps, or certain protected applications</li>
-                    <li>Should not be relied upon for critical time management or productivity purposes</li>
-                </ul>
-
-                <h3>4.3 User Control</h3>
-                <p>You maintain full control over:</p>
-                <ul>
-                    <li>Which apps are blocked during prayer sessions</li>
-                    <li>The duration of prayer sessions</li>
-                    <li>Starting, pausing, or cancelling prayer sessions at any time</li>
-                    <li>Revoking Screen Time permissions through your device settings</li>
-                </ul>
-            </section>
-
-            <section>
-                <h2>5. Data Collection and Privacy</h2>
-
-                <h3>5.1 Information We Collect</h3>
-                <p>Prayer Lock collects and stores the following information:</p>
-                <ul>
-                    <li><strong>Account Information:</strong> Email address, full name, and profile picture from your authentication provider</li>
-                    <li><strong>Prayer Data:</strong> Prayer session times, durations, types, mood ratings, and personal notes</li>
-                    <li><strong>Usage Statistics:</strong> Streak data, total prayers completed, and prayer history</li>
-                    <li><strong>Preferences:</strong> Prayer schedule settings, notification preferences, selected apps for blocking, and language preferences</li>
-                    <li><strong>Onboarding Information:</strong> Age range, spiritual state, relationship with God, and prayer frequency (optional)</li>
-                </ul>
-
-                <h3>5.2 Data Usage</h3>
-                <p>We use your data to:</p>
-                <ul>
-                    <li>Provide and improve the Service</li>
-                    <li>Send prayer reminders and notifications</li>
-                    <li>Track your prayer streaks and statistics</li>
-                    <li>Personalize your experience</li>
-                    <li>Analyze app usage and performance</li>
-                </ul>
-
-                <h3>5.3 Data Storage</h3>
-                <p>Your data is stored securely using Supabase, a third-party backend service provider. We implement industry-standard security measures to protect your information.</p>
-
-                <h3>5.4 Third-Party Services</h3>
-                <p>Prayer Lock integrates with the following third-party services:</p>
-                <ul>
-                    <li><strong>Supabase:</strong> Database and authentication backend</li>
-                    <li><strong>Apple Sign In:</strong> Authentication service</li>
-                    <li><strong>Google Sign In:</strong> Authentication service</li>
-                    <li><strong>Expo Services:</strong> App development and deployment platform</li>
-                </ul>
-
-                <p>These services have their own privacy policies and terms of service that govern their use of your data.</p>
-            </section>
-
-            <section>
-                <h2>6. User Responsibilities and Conduct</h2>
-
-                <p>You agree to:</p>
-                <ul>
-                    <li>Use Prayer Lock for lawful purposes only</li>
-                    <li>Not attempt to reverse engineer, decompile, or hack the App</li>
-                    <li>Not interfere with the proper functioning of the Service</li>
-                    <li>Not use the Service to harm, harass, or violate the rights of others</li>
-                    <li>Not share your account credentials with others</li>
-                    <li>Not attempt to bypass app blocking mechanisms through unauthorized means</li>
-                    <li>Comply with all applicable laws and regulations in your use of the Service</li>
-                </ul>
-            </section>
-
-            <section>
-                <h2>7. Notifications and Communications</h2>
-
-                <p>By using Prayer Lock, you consent to receive:</p>
-                <ul>
-                    <li>Prayer reminder notifications at your scheduled times</li>
-                    <li>Streak reminder notifications</li>
-                    <li>Motivational and encouragement messages</li>
-                    <li>Service-related announcements and updates</li>
-                </ul>
-
-                <p>You can manage notification preferences within the App settings or your device settings at any time.</p>
-            </section>
-
-            <section>
-                <h2>8. Intellectual Property Rights</h2>
-
-                <h3>8.1 Our Property</h3>
-                <p>Prayer Lock and all of its original content, features, functionality, design, trademarks, logos, and branding are owned by Prayer Lock and are protected by international copyright, trademark, patent, trade secret, and other intellectual property laws.</p>
-
-                <h3>8.2 License to Use</h3>
-                <p>We grant you a limited, non-exclusive, non-transferable, revocable license to use Prayer Lock for personal, non-commercial purposes in accordance with these Terms.</p>
-
-                <h3>8.3 Your Content</h3>
-                <p>You retain ownership of any personal notes, reflections, or other content you create within the App. By using the Service, you grant us a license to store and process this content solely for the purpose of providing the Service to you.</p>
-            </section>
-
-            <section>
-                <h2>9. Subscription and Payment Terms</h2>
-
-                <p><em>Note: The following applies if Prayer Lock offers premium subscription features.</em></p>
-
-                <h3>9.1 Free and Premium Features</h3>
-                <p>Prayer Lock may offer both free and premium subscription tiers with varying features and limitations.</p>
-
-                <h3>9.2 Billing</h3>
-                <p>Subscription fees are charged through your app store account (Apple App Store or Google Play Store) and are subject to the terms and policies of those platforms.</p>
-
-                <h3>9.3 Cancellation and Refunds</h3>
-                <p>You may cancel your subscription at any time through your app store account settings. Refunds are subject to the refund policies of the Apple App Store or Google Play Store.</p>
-
-                <h3>9.4 Price Changes</h3>
-                <p>We reserve the right to modify subscription pricing with reasonable notice. Price changes will apply to subsequent billing periods.</p>
-            </section>
-
-            <section>
-                <h2>10. Disclaimers and Limitations of Liability</h2>
-
-                <h3>10.1 Service "As Is"</h3>
-                <p>Prayer Lock is provided on an "as is" and "as available" basis without warranties of any kind, either express or implied, including but not limited to:</p>
-                <ul>
-                    <li>Warranties of merchantability, fitness for a particular purpose, or non-infringement</li>
-                    <li>Guarantees of uninterrupted, timely, secure, or error-free service</li>
-                    <li>Warranties regarding the accuracy, reliability, or completeness of any content</li>
-                </ul>
-
-                <h3>10.2 Not Professional Advice</h3>
-                <p>Prayer Lock is a tool to support your personal prayer practice. It is not a substitute for:</p>
-                <ul>
-                    <li>Professional mental health counseling or therapy</li>
-                    <li>Medical advice or treatment</li>
-                    <li>Spiritual or religious guidance from qualified clergy or advisors</li>
-                </ul>
-
-                <h3>10.3 Limitation of Liability</h3>
-                <p>To the maximum extent permitted by law, Prayer Lock and its affiliates, officers, employees, agents, and licensors shall not be liable for:</p>
-                <ul>
-                    <li>Any indirect, incidental, special, consequential, or punitive damages</li>
-                    <li>Loss of profits, data, use, goodwill, or other intangible losses</li>
-                    <li>Damages resulting from unauthorized access to or use of our servers</li>
-                    <li>Interruption or cessation of the Service</li>
-                    <li>Bugs, viruses, or harmful code transmitted through the Service</li>
-                    <li>Errors or omissions in content</li>
-                    <li>Any consequences resulting from app blocking functionality, including missed notifications, calls, or messages</li>
-                </ul>
-
-                <h3>10.4 Maximum Liability</h3>
-                <p>In no event shall our total liability to you for all damages exceed the amount you paid us in the twelve (12) months prior to the event giving rise to the liability, or $100 USD, whichever is greater.</p>
-            </section>
-
-            <section>
-                <h2>11. Indemnification</h2>
-
-                <p>You agree to indemnify, defend, and hold harmless Prayer Lock and its affiliates, officers, directors, employees, agents, and licensors from any claims, liabilities, damages, losses, costs, or expenses (including reasonable attorneys' fees) arising from:</p>
-                <ul>
-                    <li>Your use or misuse of the Service</li>
-                    <li>Your violation of these Terms</li>
-                    <li>Your violation of any rights of another party</li>
-                    <li>Your violation of any applicable laws or regulations</li>
-                </ul>
-            </section>
-
-            <section>
-                <h2>12. Termination</h2>
-
-                <h3>12.1 Termination by You</h3>
-                <p>You may terminate your account at any time by:</p>
-                <ul>
-                    <li>Deleting your account through the App settings</li>
-                    <li>Uninstalling the App from your device</li>
-                    <li>Contacting us at support@prayer-lock.com</li>
-                </ul>
-
-                <h3>12.2 Termination by Us</h3>
-                <p>We reserve the right to suspend or terminate your access to the Service at any time, without prior notice, for:</p>
-                <ul>
-                    <li>Violation of these Terms</li>
-                    <li>Fraudulent, abusive, or illegal activity</li>
-                    <li>Extended periods of inactivity</li>
-                    <li>Technical or security reasons</li>
-                    <li>Discontinuation of the Service</li>
-                </ul>
-
-                <h3>12.3 Effect of Termination</h3>
-                <p>Upon termination:</p>
-                <ul>
-                    <li>Your right to use the Service will immediately cease</li>
-                    <li>We may delete your account data in accordance with our data retention policies</li>
-                    <li>Provisions of these Terms that by their nature should survive termination will remain in effect</li>
-                </ul>
-            </section>
-
-            <section>
-                <h2>13. Changes to the Service and Terms</h2>
-
-                <h3>13.1 Service Modifications</h3>
-                <p>We reserve the right to:</p>
-                <ul>
-                    <li>Modify, suspend, or discontinue any part of the Service at any time</li>
-                    <li>Add or remove features</li>
-                    <li>Update the App with new versions</li>
-                </ul>
-
-                <p>We are not liable for any modification, suspension, or discontinuance of the Service.</p>
-
-                <h3>13.2 Terms Updates</h3>
-                <p>We may revise these Terms from time to time. We will notify you of material changes by:</p>
-                <ul>
-                    <li>Posting the updated Terms in the App</li>
-                    <li>Updating the "Last Updated" date at the top of this page</li>
-                    <li>Sending you a notification through the App or email</li>
-                </ul>
-
-                <p>Your continued use of the Service after changes take effect constitutes acceptance of the revised Terms.</p>
-            </section>
-
-            <section>
-                <h2>14. Governing Law and Dispute Resolution</h2>
-
-                <h3>14.1 Governing Law</h3>
-                <p>These Terms shall be governed by and construed in accordance with the laws of [Your Jurisdiction], without regard to its conflict of law provisions.</p>
-
-                <h3>14.2 Dispute Resolution</h3>
-                <p>Any disputes arising from these Terms or your use of the Service shall be resolved through:</p>
-                <ol>
-                    <li><strong>Informal Resolution:</strong> Contact us at support@prayer-lock.com to attempt good-faith resolution</li>
-                    <li><strong>Arbitration:</strong> If informal resolution fails, disputes will be resolved through binding arbitration in accordance with the rules of [Arbitration Organization]</li>
-                </ol>
-
-                <h3>14.3 Class Action Waiver</h3>
-                <p>You agree to resolve disputes with us on an individual basis and waive your right to participate in class actions, class arbitrations, or representative actions.</p>
-            </section>
-
-            <section>
-                <h2>15. Miscellaneous</h2>
-
-                <h3>15.1 Entire Agreement</h3>
-                <p>These Terms, together with our Privacy Policy, constitute the entire agreement between you and Prayer Lock regarding the Service.</p>
-
-                <h3>15.2 Severability</h3>
-                <p>If any provision of these Terms is found to be unenforceable or invalid, that provision will be limited or eliminated to the minimum extent necessary, and the remaining provisions will remain in full force and effect.</p>
-
-                <h3>15.3 Waiver</h3>
-                <p>Our failure to enforce any right or provision of these Terms will not be deemed a waiver of such right or provision.</p>
-
-                <h3>15.4 Assignment</h3>
-                <p>You may not assign or transfer these Terms or your rights under them without our prior written consent. We may assign these Terms without restriction.</p>
-
-                <h3>15.5 Force Majeure</h3>
-                <p>We shall not be liable for any failure or delay in performance due to circumstances beyond our reasonable control, including but not limited to acts of God, war, terrorism, riots, natural disasters, or failures of third-party services.</p>
-            </section>
-
-            <section>
-                <h2>16. Contact Information</h2>
-
-                <p>If you have any questions, concerns, or feedback about these Terms or the Service, please contact us:</p>
-
-                <p>
-                    <strong>Email:</strong> support@prayer-lock.com<br>
-                    <strong>Website:</strong> <a href="https://prayer-lock.com">prayer-lock.com</a>
-                </p>
-
-                <p>We will make reasonable efforts to respond to your inquiries within 5-7 business days.</p>
-            </section>
-
-            <section style="margin-top: 60px; padding-top: 40px; border-top: 2px solid #E5E5EA;">
-                <h2>Acknowledgment</h2>
-                <p>By using Prayer Lock, you acknowledge that you have read these Terms and Conditions, understand them, and agree to be bound by them. If you do not agree to these Terms, you must not use the Service.</p>
-
-                <p><strong>Thank you for using Prayer Lock to strengthen your prayer life and deepen your relationship with God.</strong></p>
-            </section>
-
-            <a href="index.html" class="back-link">← Back to Home</a>
-        </main>
-
-        <footer>
-            <ul class="social-links">
-                <li><a class="yt" href="https://www.youtube.com/@prayer-lock" target="_blank" rel="noopener me" aria-label="Prayer Lock on YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></li>
-                <li><a class="ig" href="https://www.instagram.com/prayer.lockapp/" target="_blank" rel="noopener me" aria-label="Prayer Lock on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a></li>
-                <li><a class="th" href="https://www.threads.com/@prayer.lockapp" target="_blank" rel="noopener me" aria-label="Prayer Lock on Threads" title="Threads"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a></li>
-            </ul>
-            <div class="footer-links">
-                <a href="terms.html">Terms of Service</a>
-                <a href="privacy.html">Privacy Policy</a>
-                <a href="delete-account.html">Delete Account</a>
-                <a href="mailto:support@prayer-lock.com">Contact Us</a>
-            </div>
-            <p style="color: #8E8E93; font-size: 0.9rem;">&copy; 2026 Prayer Lock. All rights reserved.</p>
-        </footer>
-    </div>
+<header class="top"><div class="wrap top-in">
+<a class="brand-pill" href="/"><img src="/app-icon.png" alt="" width="40" height="40">Prayer Lock</a>
+<nav class="nav" aria-label="Site"><a href="/blog/">Blog</a><a href="/compare/">Compare</a><a href="/about/">About</a></nav>
+<a class="btn sm" href="https://apps.apple.com/app/prayer-lock-quiet-time/id6758918601" target="_blank" rel="noopener">Get the app</a>
+</div></header>
+<main>
+<div class="band b-sun" data-a="📜" data-b="🔒"><div class="wrap"><div class="band-in">
+<a class="crumb" href="/">&larr; Home</a>
+<h1>Terms and Conditions</h1>
+<p class="byline">Last Updated: February 12, 2026</p>
+</div></div></div>
+<div class="sheet"><div class="wrap">
+<div class="paper">
+<details class="toc"><summary>On this page</summary><ol><li><a href="#s1">Acceptance of Terms</a></li><li><a href="#s2">Description of Service</a></li><li><a href="#s3">User Accounts and Authentication</a></li><li><a href="#s4">App Blocking Functionality</a></li><li><a href="#s5">Data Collection and Privacy</a></li><li><a href="#s6">User Responsibilities and Conduct</a></li><li><a href="#s7">Notifications and Communications</a></li><li><a href="#s8">Intellectual Property Rights</a></li><li><a href="#s9">Subscription and Payment Terms</a></li><li><a href="#s10">Disclaimers and Limitations of Liability</a></li><li><a href="#s11">Indemnification</a></li><li><a href="#s12">Termination</a></li><li><a href="#s13">Changes to the Service and Terms</a></li><li><a href="#s14">Governing Law and Dispute Resolution</a></li><li><a href="#s15">Miscellaneous</a></li><li><a href="#s16">Contact Information</a></li><li><a href="#s17">Acknowledgment</a></li></ol></details>
+    <section>
+        <p>Welcome to Prayer Lock. These Terms and Conditions ("Terms") govern your use of the Prayer Lock mobile application (the "App") and related services (collectively, the "Service"). By accessing or using our Service, you agree to be bound by these Terms.</p>
+
+        <div class="highlight">
+            <strong>Important:</strong> Please read these Terms carefully before using the App. If you do not agree to these Terms, you may not use the Service.
+        </div>
+    </section>
+
+    <section>
+        <h2 id="s1">1. Acceptance of Terms</h2>
+        <p>By creating an account, downloading, installing, or using Prayer Lock, you acknowledge that you have read, understood, and agree to be bound by these Terms and our Privacy Policy. If you are using the Service on behalf of an organization, you represent and warrant that you have the authority to bind that organization to these Terms.</p>
+    </section>
+
+    <section>
+        <h2 id="s2">2. Description of Service</h2>
+        <p>Prayer Lock is a mobile application designed to help users maintain a consistent prayer practice by:</p>
+        <ul>
+            <li><strong>Scheduling Prayer Times:</strong> Setting up customizable daily prayer schedules and reminders</li>
+            <li><strong>App Blocking:</strong> Temporarily restricting access to selected applications during prayer sessions using iOS Screen Time API or similar platform-specific technologies</li>
+            <li><strong>Prayer Tracking:</strong> Recording prayer sessions, durations, and maintaining prayer history</li>
+            <li><strong>Streak Monitoring:</strong> Tracking consecutive days of completed prayers and personal statistics</li>
+            <li><strong>Mood Logging:</strong> Recording mood and reflections after prayer sessions</li>
+            <li><strong>Notifications:</strong> Sending prayer reminders and motivational notifications</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 id="s3">3. User Accounts and Authentication</h2>
+
+        <h3>3.1 Account Creation</h3>
+        <p>To use Prayer Lock, you must create an account using one of the following authentication methods:</p>
+        <ul>
+            <li>Apple Sign In</li>
+            <li>Google Sign In</li>
+        </ul>
+
+        <h3>3.2 Account Responsibilities</h3>
+        <p>You are responsible for:</p>
+        <ul>
+            <li>Maintaining the confidentiality of your account credentials</li>
+            <li>All activities that occur under your account</li>
+            <li>Providing accurate, current, and complete information during registration</li>
+            <li>Notifying us immediately of any unauthorized use of your account</li>
+        </ul>
+
+        <h3>3.3 Account Eligibility</h3>
+        <p>You must be at least 13 years old to use Prayer Lock. If you are under 18, you must have permission from a parent or legal guardian to use the Service.</p>
+    </section>
+
+    <section>
+        <h2 id="s4">4. App Blocking Functionality</h2>
+
+        <h3>4.1 Screen Time API and Permissions</h3>
+        <p>Prayer Lock uses platform-specific APIs (such as iOS Screen Time API with FamilyControls and ManagedSettings frameworks) to temporarily restrict access to selected applications during prayer sessions. By using this feature, you:</p>
+        <ul>
+            <li>Grant Prayer Lock the necessary permissions to manage app restrictions on your device</li>
+            <li>Acknowledge that you can select which apps to block during prayer time</li>
+            <li>Understand that blocking is temporary and automatically lifts when the prayer session ends or is cancelled</li>
+            <li>Accept responsibility for any consequences resulting from blocking or unblocking apps</li>
+        </ul>
+
+        <h3>4.2 Limitations and Disclaimers</h3>
+        <p>The app blocking feature:</p>
+        <ul>
+            <li>Depends on platform-specific APIs that may change or become unavailable</li>
+            <li>May not work on all devices or operating system versions</li>
+            <li>Cannot block emergency services, system apps, or certain protected applications</li>
+            <li>Should not be relied upon for critical time management or productivity purposes</li>
+        </ul>
+
+        <h3>4.3 User Control</h3>
+        <p>You maintain full control over:</p>
+        <ul>
+            <li>Which apps are blocked during prayer sessions</li>
+            <li>The duration of prayer sessions</li>
+            <li>Starting, pausing, or cancelling prayer sessions at any time</li>
+            <li>Revoking Screen Time permissions through your device settings</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 id="s5">5. Data Collection and Privacy</h2>
+
+        <h3>5.1 Information We Collect</h3>
+        <p>Prayer Lock collects and stores the following information:</p>
+        <ul>
+            <li><strong>Account Information:</strong> Email address, full name, and profile picture from your authentication provider</li>
+            <li><strong>Prayer Data:</strong> Prayer session times, durations, types, mood ratings, and personal notes</li>
+            <li><strong>Usage Statistics:</strong> Streak data, total prayers completed, and prayer history</li>
+            <li><strong>Preferences:</strong> Prayer schedule settings, notification preferences, selected apps for blocking, and language preferences</li>
+            <li><strong>Onboarding Information:</strong> Age range, spiritual state, relationship with God, and prayer frequency (optional)</li>
+        </ul>
+
+        <h3>5.2 Data Usage</h3>
+        <p>We use your data to:</p>
+        <ul>
+            <li>Provide and improve the Service</li>
+            <li>Send prayer reminders and notifications</li>
+            <li>Track your prayer streaks and statistics</li>
+            <li>Personalize your experience</li>
+            <li>Analyze app usage and performance</li>
+        </ul>
+
+        <h3>5.3 Data Storage</h3>
+        <p>Your data is stored securely using Supabase, a third-party backend service provider. We implement industry-standard security measures to protect your information.</p>
+
+        <h3>5.4 Third-Party Services</h3>
+        <p>Prayer Lock integrates with the following third-party services:</p>
+        <ul>
+            <li><strong>Supabase:</strong> Database and authentication backend</li>
+            <li><strong>Apple Sign In:</strong> Authentication service</li>
+            <li><strong>Google Sign In:</strong> Authentication service</li>
+            <li><strong>Expo Services:</strong> App development and deployment platform</li>
+        </ul>
+
+        <p>These services have their own privacy policies and terms of service that govern their use of your data.</p>
+    </section>
+
+    <section>
+        <h2 id="s6">6. User Responsibilities and Conduct</h2>
+
+        <p>You agree to:</p>
+        <ul>
+            <li>Use Prayer Lock for lawful purposes only</li>
+            <li>Not attempt to reverse engineer, decompile, or hack the App</li>
+            <li>Not interfere with the proper functioning of the Service</li>
+            <li>Not use the Service to harm, harass, or violate the rights of others</li>
+            <li>Not share your account credentials with others</li>
+            <li>Not attempt to bypass app blocking mechanisms through unauthorized means</li>
+            <li>Comply with all applicable laws and regulations in your use of the Service</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 id="s7">7. Notifications and Communications</h2>
+
+        <p>By using Prayer Lock, you consent to receive:</p>
+        <ul>
+            <li>Prayer reminder notifications at your scheduled times</li>
+            <li>Streak reminder notifications</li>
+            <li>Motivational and encouragement messages</li>
+            <li>Service-related announcements and updates</li>
+        </ul>
+
+        <p>You can manage notification preferences within the App settings or your device settings at any time.</p>
+    </section>
+
+    <section>
+        <h2 id="s8">8. Intellectual Property Rights</h2>
+
+        <h3>8.1 Our Property</h3>
+        <p>Prayer Lock and all of its original content, features, functionality, design, trademarks, logos, and branding are owned by Prayer Lock and are protected by international copyright, trademark, patent, trade secret, and other intellectual property laws.</p>
+
+        <h3>8.2 License to Use</h3>
+        <p>We grant you a limited, non-exclusive, non-transferable, revocable license to use Prayer Lock for personal, non-commercial purposes in accordance with these Terms.</p>
+
+        <h3>8.3 Your Content</h3>
+        <p>You retain ownership of any personal notes, reflections, or other content you create within the App. By using the Service, you grant us a license to store and process this content solely for the purpose of providing the Service to you.</p>
+    </section>
+
+    <section>
+        <h2 id="s9">9. Subscription and Payment Terms</h2>
+
+        <p><em>Note: The following applies if Prayer Lock offers premium subscription features.</em></p>
+
+        <h3>9.1 Free and Premium Features</h3>
+        <p>Prayer Lock may offer both free and premium subscription tiers with varying features and limitations.</p>
+
+        <h3>9.2 Billing</h3>
+        <p>Subscription fees are charged through your app store account (Apple App Store or Google Play Store) and are subject to the terms and policies of those platforms.</p>
+
+        <h3>9.3 Cancellation and Refunds</h3>
+        <p>You may cancel your subscription at any time through your app store account settings. Refunds are subject to the refund policies of the Apple App Store or Google Play Store.</p>
+
+        <h3>9.4 Price Changes</h3>
+        <p>We reserve the right to modify subscription pricing with reasonable notice. Price changes will apply to subsequent billing periods.</p>
+    </section>
+
+    <section>
+        <h2 id="s10">10. Disclaimers and Limitations of Liability</h2>
+
+        <h3>10.1 Service "As Is"</h3>
+        <p>Prayer Lock is provided on an "as is" and "as available" basis without warranties of any kind, either express or implied, including but not limited to:</p>
+        <ul>
+            <li>Warranties of merchantability, fitness for a particular purpose, or non-infringement</li>
+            <li>Guarantees of uninterrupted, timely, secure, or error-free service</li>
+            <li>Warranties regarding the accuracy, reliability, or completeness of any content</li>
+        </ul>
+
+        <h3>10.2 Not Professional Advice</h3>
+        <p>Prayer Lock is a tool to support your personal prayer practice. It is not a substitute for:</p>
+        <ul>
+            <li>Professional mental health counseling or therapy</li>
+            <li>Medical advice or treatment</li>
+            <li>Spiritual or religious guidance from qualified clergy or advisors</li>
+        </ul>
+
+        <h3>10.3 Limitation of Liability</h3>
+        <p>To the maximum extent permitted by law, Prayer Lock and its affiliates, officers, employees, agents, and licensors shall not be liable for:</p>
+        <ul>
+            <li>Any indirect, incidental, special, consequential, or punitive damages</li>
+            <li>Loss of profits, data, use, goodwill, or other intangible losses</li>
+            <li>Damages resulting from unauthorized access to or use of our servers</li>
+            <li>Interruption or cessation of the Service</li>
+            <li>Bugs, viruses, or harmful code transmitted through the Service</li>
+            <li>Errors or omissions in content</li>
+            <li>Any consequences resulting from app blocking functionality, including missed notifications, calls, or messages</li>
+        </ul>
+
+        <h3>10.4 Maximum Liability</h3>
+        <p>In no event shall our total liability to you for all damages exceed the amount you paid us in the twelve (12) months prior to the event giving rise to the liability, or $100 USD, whichever is greater.</p>
+    </section>
+
+    <section>
+        <h2 id="s11">11. Indemnification</h2>
+
+        <p>You agree to indemnify, defend, and hold harmless Prayer Lock and its affiliates, officers, directors, employees, agents, and licensors from any claims, liabilities, damages, losses, costs, or expenses (including reasonable attorneys' fees) arising from:</p>
+        <ul>
+            <li>Your use or misuse of the Service</li>
+            <li>Your violation of these Terms</li>
+            <li>Your violation of any rights of another party</li>
+            <li>Your violation of any applicable laws or regulations</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 id="s12">12. Termination</h2>
+
+        <h3>12.1 Termination by You</h3>
+        <p>You may terminate your account at any time by:</p>
+        <ul>
+            <li>Deleting your account through the App settings</li>
+            <li>Uninstalling the App from your device</li>
+            <li>Contacting us at support@prayer-lock.com</li>
+        </ul>
+
+        <h3>12.2 Termination by Us</h3>
+        <p>We reserve the right to suspend or terminate your access to the Service at any time, without prior notice, for:</p>
+        <ul>
+            <li>Violation of these Terms</li>
+            <li>Fraudulent, abusive, or illegal activity</li>
+            <li>Extended periods of inactivity</li>
+            <li>Technical or security reasons</li>
+            <li>Discontinuation of the Service</li>
+        </ul>
+
+        <h3>12.3 Effect of Termination</h3>
+        <p>Upon termination:</p>
+        <ul>
+            <li>Your right to use the Service will immediately cease</li>
+            <li>We may delete your account data in accordance with our data retention policies</li>
+            <li>Provisions of these Terms that by their nature should survive termination will remain in effect</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2 id="s13">13. Changes to the Service and Terms</h2>
+
+        <h3>13.1 Service Modifications</h3>
+        <p>We reserve the right to:</p>
+        <ul>
+            <li>Modify, suspend, or discontinue any part of the Service at any time</li>
+            <li>Add or remove features</li>
+            <li>Update the App with new versions</li>
+        </ul>
+
+        <p>We are not liable for any modification, suspension, or discontinuance of the Service.</p>
+
+        <h3>13.2 Terms Updates</h3>
+        <p>We may revise these Terms from time to time. We will notify you of material changes by:</p>
+        <ul>
+            <li>Posting the updated Terms in the App</li>
+            <li>Updating the "Last Updated" date at the top of this page</li>
+            <li>Sending you a notification through the App or email</li>
+        </ul>
+
+        <p>Your continued use of the Service after changes take effect constitutes acceptance of the revised Terms.</p>
+    </section>
+
+    <section>
+        <h2 id="s14">14. Governing Law and Dispute Resolution</h2>
+
+        <h3>14.1 Governing Law</h3>
+        <p>These Terms shall be governed by and construed in accordance with the laws of [Your Jurisdiction], without regard to its conflict of law provisions.</p>
+
+        <h3>14.2 Dispute Resolution</h3>
+        <p>Any disputes arising from these Terms or your use of the Service shall be resolved through:</p>
+        <ol>
+            <li><strong>Informal Resolution:</strong> Contact us at support@prayer-lock.com to attempt good-faith resolution</li>
+            <li><strong>Arbitration:</strong> If informal resolution fails, disputes will be resolved through binding arbitration in accordance with the rules of [Arbitration Organization]</li>
+        </ol>
+
+        <h3>14.3 Class Action Waiver</h3>
+        <p>You agree to resolve disputes with us on an individual basis and waive your right to participate in class actions, class arbitrations, or representative actions.</p>
+    </section>
+
+    <section>
+        <h2 id="s15">15. Miscellaneous</h2>
+
+        <h3>15.1 Entire Agreement</h3>
+        <p>These Terms, together with our Privacy Policy, constitute the entire agreement between you and Prayer Lock regarding the Service.</p>
+
+        <h3>15.2 Severability</h3>
+        <p>If any provision of these Terms is found to be unenforceable or invalid, that provision will be limited or eliminated to the minimum extent necessary, and the remaining provisions will remain in full force and effect.</p>
+
+        <h3>15.3 Waiver</h3>
+        <p>Our failure to enforce any right or provision of these Terms will not be deemed a waiver of such right or provision.</p>
+
+        <h3>15.4 Assignment</h3>
+        <p>You may not assign or transfer these Terms or your rights under them without our prior written consent. We may assign these Terms without restriction.</p>
+
+        <h3>15.5 Force Majeure</h3>
+        <p>We shall not be liable for any failure or delay in performance due to circumstances beyond our reasonable control, including but not limited to acts of God, war, terrorism, riots, natural disasters, or failures of third-party services.</p>
+    </section>
+
+    <section>
+        <h2 id="s16">16. Contact Information</h2>
+
+        <p>If you have any questions, concerns, or feedback about these Terms or the Service, please contact us:</p>
+
+        <p>
+            <strong>Email:</strong> support@prayer-lock.com<br>
+            <strong>Website:</strong> <a href="https://prayer-lock.com">prayer-lock.com</a>
+        </p>
+
+        <p>We will make reasonable efforts to respond to your inquiries within 5-7 business days.</p>
+    </section>
+
+    <section class="contact-block">
+        <h2 id="s17">Acknowledgment</h2>
+        <p>By using Prayer Lock, you acknowledge that you have read these Terms and Conditions, understand them, and agree to be bound by them. If you do not agree to these Terms, you must not use the Service.</p>
+
+        <p><strong>Thank you for using Prayer Lock to strengthen your prayer life and deepen your relationship with God.</strong></p>
+    </section>
+
+</div>
+</div></div>
+</main>
+<footer>
+<h2>Come say hi</h2>
+<div class="socials"><a class="soc yt" href="https://www.youtube.com/@prayer-lock" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><span>YouTube</span></a><a class="soc ig" href="https://www.instagram.com/prayer.lockapp/" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg><span>Instagram</span></a><a class="soc th" href="https://www.threads.com/@prayer.lockapp" target="_blank" rel="noopener me"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg><span>Threads</span></a></div>
+<nav class="footer-links" aria-label="More pages"><a href="/">Home</a><a href="/blog/">Blog</a><a href="/compare/">Compare</a><a href="/about/">About</a><a href="/prayer-lock-app/">The app</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><a href="/delete-account.html">Delete Account</a></nav>
+<p class="legal" style="margin-top:22px"><span>&copy; 2026 Prayer Lock. All rights reserved.</span> <a href="#" onclick="openContactModal(); return false;">Contact Us</a></p>
+<details class="more"><summary>More ways to use Prayer Lock</summary>
+<div class="footer-variants"><a href="/lp/focus/">Beat doomscrolling</a><a href="/lp/quiet-time/">Daily quiet time</a><a href="/lp/catholic/">Keep your prayer rule</a><a href="/lp/morning-routine/">Morning prayer habit</a></div>
+</details>
+</footer>
+
+<div class="modal-overlay" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+<div class="modal-content">
+<button type="button" class="modal-close" onclick="closeModals()" aria-label="Close">&times;</button>
+<h2 id="contactTitle">Contact Us</h2>
+<p>Have a question or feedback? We&#x27;d love to hear from you.</p>
+<form class="waitlist-form" id="contactForm">
+<label class="form-group">Email address<input type="email" id="contactEmail" name="email" placeholder="your@email.com" required autocomplete="email"></label>
+<label class="form-group">Message<textarea id="contactMessage" name="message" placeholder="Write your message here..." required rows="4"></textarea></label>
+<button type="submit" class="submit-btn">Send message</button>
+<div class="form-message" aria-live="polite"></div>
+</form>
+</div>
+</div>
+<div class="modal-overlay" id="waitlistModal" role="dialog" aria-modal="true" aria-labelledby="waitTitle">
+<div class="modal-content">
+<button type="button" class="modal-close" onclick="closeModals()" aria-label="Close">&times;</button>
+<h2 id="waitTitle">Join the waitlist</h2>
+<p>Be the first to know when Prayer Lock launches on your device.</p>
+<form class="waitlist-form" id="waitlistForm">
+<label class="form-group">Email address<input type="email" id="userEmail" name="email" placeholder="your@email.com" required autocomplete="email"></label>
+<button type="submit" class="submit-btn">Join waitlist</button>
+<div class="form-message" aria-live="polite"></div>
+</form>
+</div>
+</div>
+<script>window.FORM_TEXT = {"send": "Send message", "sending": "Sending...", "sent": "✓ Message sent! We'll get back to you soon.", "join": "Join waitlist", "joining": "Adding...", "joined": "✓ You're on the list! We'll notify you at launch.", "error": "✗ Something went wrong. Please try again."};</script>
+<script src="/landing/forms.js"></script>
+<script src="/landing/art.js"></script>
+<script src="/landing/page.js"></script>
 </body>
 </html>
