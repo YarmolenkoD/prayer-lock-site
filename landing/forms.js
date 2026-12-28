@@ -8,7 +8,7 @@
     mail: 'Email me at launch', mail_hint: 'We’ll write when Android is out for everyone.',
     go: 'Join the test', both: 'Save and join the test', saved: '✓ Saved! Opening the test page...',
   };
-  const TEST_PAGE = '/android-beta/';
+  const TEST_PAGE = A.page || '/android-beta/';
   let platform = null, opener = null;
 
   /* Android dialog: join the closed test, leave an email, or both. */
